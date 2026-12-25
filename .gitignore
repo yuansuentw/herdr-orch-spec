@@ -1,0 +1,6 @@
+# 執行期狀態與暫存檔（不進版控）
+scripts/herdr/inbox/
+scripts/herdr/active_jobs/
+__pycache__/
+*.py[cod]
+.DS_Store
